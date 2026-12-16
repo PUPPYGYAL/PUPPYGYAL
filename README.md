@@ -1,7 +1,7 @@
 
 <p align="center">
-go asian boy go ranma got moves😳 |
-   sign me ata 2 wish me a happy bday🥺🥳🥳
+go asian boy go ranma got moves😳 
+ 
    
    https://github.com/user-attachments/assets/fd9dd18a-b470-40ba-a9cb-da9a33c995b8
 
@@ -11,7 +11,7 @@ go asian boy go ranma got moves😳 |
  
 
  <p align="center">  
- <a href="https://punkster.atabook.org/">ata sign dis nyeowww, 2 wish pixie a happy bday</a>
+ <a href="https://punkster.atabook.org/">ata sign dis nyeowww</a>
 <p align="center">  
  <a href="https://pronouns.cc/@CYBRGHOUL/">boiii check me out nyeowww</a>
 <div align="center">
